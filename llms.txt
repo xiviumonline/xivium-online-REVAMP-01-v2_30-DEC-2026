@@ -1,0 +1,35 @@
+# Xivium
+
+> Xivium is a digital engineering and intelligent automation company. It builds the digital solution and the infrastructure and automation that make it work: AI development and integration, business automation and RPA, website and web application development, cloud and infrastructure management, Cloudflare Zero Trust security configuration, API and systems integration, domain/DNS management, and managed IT operations. Built on 26+ years of IT/telecom experience (NOC/ITSM background) and 500+ solutions delivered and problems fixed across the founder's career.
+
+Services are capabilities; Solutions are packaged customer outcomes. Quotations quote the solution and itemize services/deliverables. Security work is configuration/implementation (Zero Trust, Access, WAF, hardening), not penetration testing. Contact is via the website form; no public email or phone is published.
+
+## Services
+- [AI Development & Integration](https://xivium.online/services/ai-development-integration/): Practical AI built into your operations: agents, assistants, document intelligence and private/self-hosted deployments.
+- [Business Automation & RPA](https://xivium.online/services/business-automation-rpa/): Workflow automation that connects systems and APIs, plus RPA where the user interface is the only way in.
+- [Website & Web Application Development](https://xivium.online/services/website-web-application-development/): Business websites, e-commerce, portals and custom web applications — fast, mobile-first and SEO-ready.
+- [Cloud & Infrastructure Management](https://xivium.online/services/cloud-infrastructure-management/): Cloud, VPS and self-hosted infrastructure designed, deployed, hardened, backed up and monitored.
+- [Cloud Security & Remote Connectivity](https://xivium.online/services/cloud-security-remote-connectivity/): Cloudflare Tunnel, Zero Trust and Access — secure remote access without exposing infrastructure to the internet.
+- [API & Systems Integration](https://xivium.online/services/api-systems-integration/): CRM, ERP, Microsoft 365, messaging, payments and databases connected into one operational ecosystem.
+- [Domain, DNS & Digital Asset Management](https://xivium.online/services/domain-dns-digital-asset-management/): Domains, DNS, SSL/TLS and email authentication managed as one bundle — the foundations of your online presence.
+- [Managed IT & Infrastructure Operations](https://xivium.online/services/managed-it-infrastructure-operations/): Monitoring, alerting, incident automation and managed support — including managed automation and website services.
+
+## Solutions
+- [AI-Powered Business Operations](https://xivium.online/solutions/ai-powered-business-operations/): AI assistants, document intelligence and enquiry handling inside everyday operations.
+- [End-to-End Business Process Automation](https://xivium.online/solutions/end-to-end-business-process-automation/): Whole processes automated from initiation to completion — leads, quotes, approvals, orders, onboarding.
+- [Digital Presence & Business Growth](https://xivium.online/solutions/digital-presence-business-growth/): A professional website, hosting, domain and enquiry pipeline — a foundational engagement.
+- [Custom Business Applications & Digital Platforms](https://xivium.online/solutions/custom-business-applications-digital-platforms/): Management systems, dashboards, portals and SaaS platforms built around your process.
+- [Secure Remote Access & Zero Trust Infrastructure](https://xivium.online/solutions/secure-remote-access-zero-trust/): Identity-aware access to internal systems without exposing infrastructure to the public internet.
+- [Cloud & Managed Infrastructure](https://xivium.online/solutions/cloud-managed-infrastructure/): Cloud and VPS deployment, hosting, containers, backups and maintenance — managed for you.
+- [Connected Business Systems & Communication](https://xivium.online/solutions/connected-business-systems-communication/): CRM, ERP, Microsoft 365, Teams and Telegram unified — with centralized notifications.
+- [IT Operations Intelligence & Monitoring](https://xivium.online/solutions/it-operations-intelligence-monitoring/): Infrastructure visibility, alert management and incident automation from a NOC/ITSM background.
+
+## Key pages
+- [Home](https://xivium.online/)
+- [Process](https://xivium.online/process/)
+- [Pricing guidance](https://xivium.online/pricing/)
+- [About](https://xivium.online/about/)
+- [FAQ](https://xivium.online/faq/)
+- [Automation ROI calculator](https://xivium.online/roi-calculator/)
+- [Resources](https://xivium.online/resources/)
+- [Contact](https://xivium.online/contact/)

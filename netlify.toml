@@ -1,0 +1,98 @@
+# Netlify configuration for xivium.online (redesigned 2026-12-23)
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/thank-you"
+  to = "/thank-you.html"
+  status = 200
+
+[[redirects]]
+  from = "/privacy-policy"
+  to = "/privacy/"
+  status = 301
+
+[[redirects]]
+  from = "/terms-of-service"
+  to = "/terms/"
+  status = 301
+
+
+# Old (pre-repositioning) URLs -> nearest new page
+[[redirects]]
+  from = "/services/ai-workflow-automation/"
+  to = "/services/business-automation-rpa/"
+  status = 301
+
+[[redirects]]
+  from = "/services/ai-workflow-automation"
+  to = "/services/business-automation-rpa/"
+  status = 301
+
+[[redirects]]
+  from = "/services/custom-ai-agents/"
+  to = "/services/ai-development-integration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/custom-ai-agents"
+  to = "/services/ai-development-integration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/no-code-api-integration/"
+  to = "/services/api-systems-integration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/no-code-api-integration"
+  to = "/services/api-systems-integration/"
+  status = 301
+
+[[redirects]]
+  from = "/services/automation-analytics/"
+  to = "/services/managed-it-infrastructure-operations/"
+  status = 301
+
+[[redirects]]
+  from = "/services/automation-analytics"
+  to = "/services/managed-it-infrastructure-operations/"
+  status = 301
+
+[[redirects]]
+  from = "/use-cases/"
+  to = "/solutions/"
+  status = 301
+
+[[redirects]]
+  from = "/use-cases"
+  to = "/solutions/"
+  status = 301
+
+# Security headers everywhere; HTML revalidates so updates show promptly.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; img-src 'self' data:; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self'; connect-src 'self' https://formspree.io; form-action https://formspree.io; base-uri 'self'; frame-ancestors 'none'"
+    Cache-Control = "public, max-age=0, must-revalidate"
+
+# Versioned static assets (filenames carry the release date) cache long.
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"
